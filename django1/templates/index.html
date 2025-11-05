@@ -1,0 +1,11 @@
+{% for note in notes %}
+<h1>welcome {{note.name}}</h1>
+<p>{{note.price}}</p>
+{% endfor %}
+
+<form action="" method="post">
+    {% csrf_token %}
+    <input type="text" name="name">
+    <input type="text" name="price">
+    <input type="submit">
+</form>
